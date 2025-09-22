@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raízes Que Sustentam</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #fdfaf3; /* bege claro */
+      color: #2c2c2c;
+    }
+
+    header {
+      background-color: #a67c52; /* marrom suave */
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #d9c3a8; /* bege mais forte */
+      gap: 15px;
+      padding: 12px;
+      flex-wrap: wrap;
+    }
+
+    nav button {
+      background-color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 20px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    nav button:hover {
+      background-color: #a67c52;
+      color: white;
+    }
+
+    section {
+      display: none;
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 25px;
+      margin: 20px 0;
+    }
+
+    .card img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-top: 15px;
+       object-fit: center;
+    }
+
+    .card img.img-projeto {
+width: 300px; /* tamanho fixo desejado */
+max-width: 300px; /* garante que não fique maior que 300px */
+display: block;
+margin: 15px auto; /* centraliza */
+border-radius: 15px;
+height: auto;
+}
+
+
+.card img.img-curiosidade {
+width: 220px;
+max-width: 220px;
+display: block;
+margin: 10px auto; /* centraliza */
+border-radius: 12px;
+height: auto;
+}
+
+    .integrantes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .integrante {
+      background: #ffffff;
+      border-radius: 15px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    .integrante img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 10px;
+      border: 3px solid #a67c52;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #a67c52;
+      color: white;
+      margin-top: 40px;
+      border-top-left-radius: 30px;
+      border-top-right-radius: 30px;
+
+      
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Raízes Que Sustentam:</h1>
+    <p>O Legado Dos Povos originários</p>
+  </header>
+
+  <nav>
+    <button onclick="mostrarAba('projetoObjetivos')">Nosso Projeto</button>
+    <button onclick="mostrarAba('integrantes')">Integrantes</button>
+    <button onclick="mostrarAba('curiosidades')">Curiosidades</button>
+  </nav>
+
+  <!-- Projeto e Objetivos -->
+  <section id="projetoObjetivos" class="active">
+    <div class="card">
+      <center>
+  <img src="fotos projeto/capaprojeto.jpg" alt="Minha imagem" class= "img-projeto">
+</center> 
+      <h2>Nosso Projeto</h2>
+      <p>O projeto RAÍZES QUE SUSTENTAM: O LEGADO DOS POVOS ORIGINÁRIOS parte da problemática da invisibilização das culturas indígenas no currículo escolar e de sua relação direta com a crise climática contemporânea. Considerando que os povos originários historicamente preservam modos de vida sustentáveis e oferecem alternativas frente à degradação ambiental, busca-se compreender e valorizar esses saberes como instrumentos de resistência cultural e ambiental. O objetivo central consiste em investigar e valorizar o legado cultural, ambiental e histórico dos povos originários, promovendo no espaço escolar uma educação crítica, decolonial e sustentável que articule saberes indígenas, práticas pedagógicas e consciência socioambiental. A metodologia adotada integra pesquisa bibliográfica de autores indígenas e aliados, rodas de conversa, produções criativas (livro com materiais reciclados, maquete, jogos educativos), construção de uma horta de plantas medicinais, entrevistas e registro em caderno de campo, além da produção de vídeo acessível e parcerias comunitárias. Os resultados esperados incluem a desconstrução de estereótipos, o fortalecimento da identidade local, o desenvolvimento da consciência socioambiental e a mobilização comunitária em torno da sustentabilidade. Assim, o projeto contribui para a valorização da ancestralidade indígena, para a construção de uma educação ambiental inclusiva e para a formação cidadã comprometida com um futuro sustentável.
+</p>
+
+</div>
+
+    <div class="card">
+      <h2>Objetivos</h2>
+      <p>Investigar e valorizar o legado cultural, ambiental e histórico dos povos originários, promovendo no espaço escolar uma educação crítica, decolonial e sustentável que articule saberes indígenas, práticas pedagógicas e consciência socioambiental.</p>
+    
+    </div>
+
+<div class="card">
+      <h2>Referências</h2>
+      <p>ANTUNES, Guilherme; DE CASTRO COELHO, Larissa; TÁRREGA, Maria Cristina Vidotte Blanco. OS VERDADEIROS DONOS DA TERRA: A PROTEÇÃO AOS POVOS ORIGINÁRIOS NO BRASIL. In: Anais do Congresso Brasileiro de Processo Coletivo e Cidadania. 2024. p. 434-457.</p>
+      <p>BANIWA, Gersem. As contribuições dos povos indígenas para o desenvolvimento da ciência no Brasil: os povos originários colaboram de diversas formas com a sociedade brasileira desde a chegada dos portugueses até os dias de hoje. Ciência e Cultura, v. 74, n. 3, p. 1-6, 2022.
+</p>
+<p>BARBETTO, Igor et al. Dever constitucional de preservação do meio ambiente através da proteção dos povos originários. In: Forum Rondoniense de Pesquisa. 2023.</p>
+      <p>BENJAMIN, Antônio Herman et al. O meio ambiente na Constituição Federal de 1988. Desafios do direito ambiental no século XXI: estudos em homenagem a Paulo Affonso Leme Machado. São Paulo: Malheiros, p. 363-398, 2005.
+</p>
+      <p>BESERRA, Anderson Alves; COUTINHO, Diógenes José Gusmão. RAÍZES E RESISTÊNCIA: RECONSTRUINDO O ENSINO COM CULTURAS INDÍGENAS E AFRO-BRASILEIRAS. Revista Ibero-Americana de Humanidades, Ciências e Educação, v. 11, n. 1, p. 544-571, 2025.</p>
+      <p>DALMOLIN, Gilberto Francisco. O papel da escola entre os povos indígenas. Rio Branco: EDUFAC, 2004.
+</p>
+      <p>DE CASTRO FRANÇA, Bianca Luiza Freire. História, meio ambiente e povos originários:: saberes e resistências indígenas frente às crises do Antropoceno. História e Cultura, v. 14, n. 1, p. 12-15, 2025.</p>
+      <p>DE MIRANDA, Evely Bocardi et al. POVOS ORIGINÁRIOS E COMUNIDADES TRADICIONAIS E AS POLÍTICAS PÚBLICAS NO BRASIL. ARACÊ, v. 7, n. 1, p. 2982-2990, 2025.</p>
+      <p>DE SOUZA FILHO, Carlos Frederico Marés. O retorno da natureza e dos povos com as constituições latino-americanas. Estados e Povos na América Latina Plural, 2016.</p>
+      <p>DORNELES, Dandara Rodrigues. Palavras germinantes: entrevista com Nego Bispo. Identidade!, v. 26, n. 1 e 2, p. 14-26, 2021.</p>
+      <p>ELOY, Ludivine; EMPERAIRE, Laure; DIAS, Carla. História de vida das plantas e agricultura indígena no médio e alto Rio Negro. Manejo do Mundo. Conhecimentos e práticas dos povos indígenas do Rio Negro, p. 192-203, 2010.</p>
+      <p>FLEURI, Reinaldo Matias. Aprender com os povos indígenas. Revista de Educação Pública, v. 26, n. 62/1, p. 277-294, 2017.</p>
+      <p>GUAJAJARA, Sonia; SANTANA, Carolina Ribeiro; LUNELLI, Isabella Cristina. “Índio Integrado” e “Índio Aculturado”: O uso desses padrões de criminalização de lideranças indígenas pelo judiciário brasileiro. Revista Direito e Práxis, v. 14, p. 1247-1281, 2023.</p>
+      <p>JACOBI, Pedro. Meio ambiente e sustentabilidade. O Município no século XXI: cenários e perspectivas. Cepam–Centro de Estudos e Pesquisas de Administração Municipal, p. 175-183, 1999.</p>
+      <p>KRENAK, Ailton. Ecologia política. Ethnoscientia-Brazilian Journal of Ethnobiology and Ethnoecology, v. 3, n. 2, 2018.
+KRENAK, Ailton. Futuro ancestral. Companhia das Letras, 2022.</p>
+      <p>KRENAK, Ailton. Ideias para adiar o fim do mundo (Nova edição). Editora Companhia das letras, 2019.</p>
+      <p>KRENAK, Ailton. O amanhã não está à venda. Companhia das letras, 2020.</p>
+      <p>LAURIOLA, Vincenzo. Ecologia global contra diversidade cultural? Conservação da natureza e povos indígenas no Brasil: O Monte Roraima entre Parque Nacional e terra indígena Raposa-Serra do Sol. Ambiente & sociedade, v. 5, p. 165-189, 2003.</p>
+      <p>MARTINS, Greice et al. Das confluências, cosmologias e contra-colonizações. Uma conversa com Nego Bispo. Revista EntreRios do Programa de Pós-Graduação em Antropologia, v. 2, n. 1, p. 73-84, 2019.</p>
+      <p>MENDES, Angela et al. Chico Mendes Vive: Amazônidas em defesa da vida. Ambiente & Sociedade, v. 24, p. e0154, 2021.</p>
+      <p>SANTOS, Antônio Bispo dos. Colonização, Quilombos: Modos e Significações. Brasília: INCTI/UnB, 2015. Disponível em: <a href="http://cga.libertar.org/wp-content/uploads/2017/07/BISPO-Antonio.-Colonizacao_Quilombos.pdf." target="_blank"> http://cga.libertar.org/wp-content/uploads/2017/07/BISPO-Antonio.-Colonizacao_Quilombos.pdf.</a> Acesso em: 18 mar. 2025.</p>
+      <p>TRINDADE, Antõnio Augusto Canç̧ado; LEAL, César Barros (Ed.). Direitos humanos e meio ambiente. Expressão Gráfica e Editora, 2017.</p>
+
+
+
+
+
+
+
+      
+    </div>
+
+  </section>
+
+  <!-- Integrantes -->
+  <section id="integrantes">
+    <div class="card">
+      <h2>Integrantes</h2>
+      <div class="integrantes-grid">
+        <div class="integrante">
+          <img src="fotos projeto/Felipe.jpg" alt="Orientador">
+          <p><strong>Antonio Felipe Beserra: Orientador</strong></p>
+        </div>
+        <div class="integrante">
+          <img src="fotos projeto/Mauro.jpg" alt="Coorientador">
+          <p><strong>Mauro Peixoto:Coorientador</strong></p>
+        </div>
+        <div class="integrante">
+          <img src="fotos projeto/Alicia.jpg" alt="Líder">
+          <p><strong>Alicia Nunes: Líder</strong></p>
+        </div>
+        <div class="integrante">
+          <img src="fotos projeto/Rebeca.jpg" alt="Oradora">
+          <p><strong>Rebeca Bezerra: Oradora</strong></p>
+        </div>
+
+ <div class="integrante">
+          <img src="fotos projeto/allex2.jpg" alt="Orador">
+          <p><strong>Iane Vieira: Orador</strong></p>
+        </div>
+
+ <div class="integrante">
+          <img src="fotos projeto/Valentina.jpg" alt="Pesquisas e Caderno de Campo">
+          <p><strong>Maria Valentina Chaves: Pesquisas e Caderno de Campo</strong></p>
+        </div>
+
+ <div class="integrante">
+          <img src="fotos projeto/Frankilin.jpg"alt="Pesquisas e Caderno de Campo">
+          <p><strong>Franklin Otaviano: Pesquisas e Caderno de Campo</strong></p>
+        </div>
+
+         <div class="integrante">
+          <img src="fotos projeto/Thiego.jpg" alt="Mídia e Designer Gráfico">
+          <p><strong>Thiego De Souza: Mídia e Designer Gráfico</strong></p>
+        </div>
+
+         <div class="integrante">
+          <img src="fotos projeto/AvyllaBrasil.jpg" alt="Colaboradora Geral">
+          <p><strong>Avylla Brasil: Colaboradora Geral</strong></p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Curiosidades -->
+<section id="curiosidades">
+  <div class="card">
+    <h2>Domesticação e preservação de espécies nativas</h2>
+    <p>Muitos alimentos que consumimos hoje, como mandioca, milho, batata-doce e amendoim, foram domesticados por povos indígenas. Eles desenvolveram técnicas de cultivo adaptadas à floresta, garantindo a preservação da biodiversidade.</p>
+    <img src="fotos projeto/curiosidade1.jpg" alt="foto" class="img-curiosidade">
+  </div>
+
+  <div class="card">
+    <h2>Uso controlado do fogo</h2>
+    <p>Alguns povos utilizam queimadas controladas para renovar áreas de pastagem, afugentar pragas e estimular o crescimento de plantas específicas. Feito de forma planejada, o fogo ajuda a manter o equilíbrio ecológico sem devastar o ambiente.</p>
+    <img src="fotos projeto/uso controlado do fogo.jpg" alt="foto" class="img-curiosidade">
+  </div>
+
+  <div class="card">
+    <h2>Conhecimento dos ciclos da natureza</h2>
+    <p>Povos indígenas observam fases da lua, épocas de chuva e migração de animais para organizar plantações, pesca e coleta. Esse conhecimento tradicional funciona como um calendário ecológico, que evita a exploração em períodos de fragilidade da natureza.</p>
+    <img src="fotos projeto/conhecimento dos ciclos da natureza.webp" alt="foto" class="img-curiosidade">
+  </div>
+
+<div class="card">
+    <h2>Proteção das abelhas nativas</h2>
+    <p>Muitos povos cuidam de colmeias de abelhas sem ferrão (meliponíneos), essenciais para a polinização da floresta. Eles utilizam o mel não só como alimento, mas também como remédio, mantendo um ciclo sustentável entre humanos e natureza.</p>
+    <img src="fotos projeto/proteçao de abelhas nativas.jpeg" alt="foto" class="img-curiosidade">
+  </div>
+
+<div class="card">
+    <h2>Construções naturais e biodegradáveis</h2>
+    <p>Casas indígenas são feitas com materiais retirados da própria floresta, como palha, cipó e madeira, todos biodegradáveis. Quando deixam de ser usadas, elas se decompõem e retornam ao ambiente sem gerar lixo, mostrando um modelo de arquitetura sustentável.</p>
+    <img src="fotos projeto/construçoes naturais e biodegradaveis.jpg" alt="foto" class="img-curiosidade">
+  </div>
+
+
+</section>
+
+
+  <footer>
+    <p>© 2025 Projeto Científico | Todos os direitos reservados</p>
+  </footer>
+
+  <script>
+    function mostrarAba(id) {
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+    }
+  </script>
+</body>
+</html>
